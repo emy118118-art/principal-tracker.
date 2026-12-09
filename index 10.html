@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>منصة متابعة الأداء الوظيفي لمديرة المدرسة</title>
+<style>
+:root{--bg:#0b1a3b;--card:#13295a;--tx:#f3efe3;--mu:#a9b6d3;--pr:#d4b46a;--pr2:rgba(212,180,106,.14);--bd:rgba(212,180,106,.28);--gold:#d4b46a;--ok:#5fd39a;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:radial-gradient(circle at 20% 0,#264a8f 0,#0b1a3b 55%) fixed;color:var(--tx);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;font-size:15px}
+header{display:flex;align-items:center;gap:12px;padding:16px;border-bottom:3px solid var(--gold);background:rgba(8,18,45,.85)}
+header .lg{background:linear-gradient(135deg,#e6cf93,#b8964a);color:#0b1a3b;border-radius:14px;width:52px;height:52px;display:grid;place-items:center;font-weight:800;font-size:15px}
+header h1{margin:0;font-size:17px;color:#fff}header p{margin:2px 0 0;font-size:12px;color:var(--gold)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:10px 12px;background:rgba(8,18,45,.92);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav button{flex:0 0 auto;border:1px solid var(--bd);background:transparent;color:var(--tx);padding:8px 16px;border-radius:14px;font:inherit;font-size:13px}
+nav button.on{background:var(--gold);color:#0b1a3b;border-color:var(--gold);font-weight:700}
+main{padding:14px;max-width:820px;margin:auto}
+.card{background:linear-gradient(145deg,#2c5aa8 -40%,var(--card) 45%,#0f2147);border:1px solid var(--bd);border-inline-start:6px solid var(--gold);border-radius:22px;padding:14px;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.card h2{margin:0 0 8px;font-size:15px;color:var(--gold)}
+label{display:block;font-size:12px;color:var(--mu);margin-top:8px}
+input[type=text],input[type=tel],textarea,select{width:100%;border:1px solid var(--bd);border-radius:12px;padding:9px;background:rgba(5,12,32,.55);color:var(--tx);font:inherit;font-size:14px}
+textarea{min-height:70px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1 1 140px}
+.el{border:1px solid var(--bd);border-radius:18px;margin-bottom:10px;background:linear-gradient(145deg,#1b3b7a,#10224b)}
+.el>summary{list-style:none;padding:12px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.el>summary::-webkit-details-marker{display:none}
+.num{background:var(--gold);color:#0b1a3b;border-radius:50%;min-width:28px;height:28px;display:grid;place-items:center;font-size:13px;font-weight:800}
+.t{flex:1;font-size:14px;font-weight:600}.w{font-size:11px;color:var(--gold);font-weight:400}
+.sc{background:var(--pr2);color:var(--gold);border:1px solid var(--bd);border-radius:12px;padding:2px 9px;font-size:12px;font-weight:700;white-space:nowrap}
+.body{padding:0 12px 12px}
+.pts{display:flex;gap:6px;margin:6px 0 10px}
+.pts button{flex:1;padding:10px 0;border:1px solid var(--bd);border-radius:12px;background:rgba(5,12,32,.5);color:var(--tx);font:inherit;font-weight:700}
+.pts button.on{background:var(--gold);color:#0b1a3b;border-color:var(--gold)}
+.ev{border-top:1px dashed var(--bd);padding:8px 0}
+.ev .h{display:flex;gap:8px;align-items:flex-start;font-size:13px}
+.ev input[type=checkbox]{width:20px;height:20px;margin-top:2px;accent-color:var(--ok)}
+.ev input[type=text]{margin-top:6px;font-size:13px}
+.tag{font-size:10px;background:var(--gold);color:#0b1a3b;border-radius:8px;padding:0 6px;margin-inline-start:4px;font-weight:700}
+.big{font-size:36px;font-weight:800;color:var(--gold);text-align:center;line-height:1.1}
+.cen{text-align:center;color:var(--mu);font-size:13px}
+.bar{height:9px;background:rgba(255,255,255,.12);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#b8964a,#f0dca0)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{border:1px solid var(--bd);padding:5px;text-align:center}td:nth-child(2){text-align:right}th{background:var(--pr2);color:var(--gold)}
+.wrap{overflow-x:auto}
+.btn{background:var(--gold);color:#0b1a3b;border:0;border-radius:14px;padding:10px 16px;font:inherit;font-weight:700}
+.btn.g{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media print{nav,header,.noprint{display:none}body{background:#fff;color:#000}.card{break-inside:avoid;background:#fff;box-shadow:none}.big,.card h2,th{color:#000}}
+.yn{display:flex;gap:6px;margin-top:6px}.yn button{flex:1;padding:8px;border:1px solid var(--bd);border-radius:12px;background:rgba(5,12,32,.5);color:var(--tx);font:inherit;font-size:13px;font-weight:700}.yn .on.y{background:var(--ok);color:#06241a;border-color:var(--ok)}.yn .on.n{background:#e5736b;color:#2b0a07;border-color:#e5736b}
+.att{margin-top:12px;border-top:1px solid var(--bd);padding-top:8px}.att a{color:var(--gold)}.att .f{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-top:1px dashed var(--bd);font-size:13px;word-break:break-all}.att .f button{background:transparent;color:#e5736b;border:0;font:inherit}
+.chip{font-size:11px;padding:2px 10px;border-radius:12px;background:rgba(255,255,255,.12);color:#fff}.chip.ok{color:var(--ok)}.chip.err{background:#7a1f1a;color:#ffd7d3}
+.sub{color:var(--gold);font-weight:700;font-size:13px;margin-top:10px}.ro{white-space:pre-wrap;background:rgba(5,12,32,.45);border:1px solid var(--bd);border-radius:12px;padding:9px;font-size:14px}
+.pts button:disabled{opacity:.85}
+</style>
+</head>
+<body>
+<header><div class="lg">أداء</div><div style="flex:1"><h1>منصة متابعة الأداء الوظيفي لمديرة المدرسة</h1><p>العام الدراسي 1448هـ – 2027م <span id="rl" style="color:#fff"></span></p><span id="st" class="chip"></span></div></header>
+<nav id="nav"></nav>
+<main id="m"></main>
+<script>
+const CFG={
+  apiKey: "AIzaSyDfhuLbH-X0UlvmTrWxGN3D0iRZwYuL5m0",
+  authDomain: "principaltracker1448.firebaseapp.com",
+  projectId: "principaltracker1448",
+  storageBucket: "principaltracker1448.firebasestorage.app",
+  messagingSenderId: "578661287677",
+  appId: "1:578661287677:web:ed8d99475c82e9b76ea094"
+};
+const E=[["أداء الواجبات الوظيفية",5,["سجل العمل الرسمي وإجراءات التأخر والغياب والاستئذان","اطلاع منسوبي المدرسة على الأدلة والتعاميم الهامة","التوقيت الزمني لليوم الدراسي","متابعة حضور الطابور الصباحي","الالتزام الدائم بمواعيد العمل","تحديث بيانات منسوبي المدرسة في نظامي نور وفارس","المناوبة والإشراف وإعداد تقاريرها","سجل الانتظار ومتابعة تفعيل حصص الانتظار","متابعة سير الحصص الدراسية","متابعة تفعيل حصص الإتقان","إعداد الجدول المدرسي واعتماده ونشره وتفعيله","متابعة تفعيل قواعد السلوك الوظيفي وأخلاقيات الوظيفة العامة","الاجتماعات المدرسية والتبليغات الداخلية"]],["التفاعل مع المجتمع المهني",5,["الأنشطة والفعاليات المهنية","مساعدة الآخرين للمشاركة في الأنشطة والفعاليات","تفعيل الشراكات المهنية","تفعيل المنصات التقنية للتطوير المهني"]],["التفاعل مع أولياء الأمور",5,["الشراكة المجتمعية مع أولياء الأمور في عملية التعليم","استبانات قياس رضا ولي الأمر ومعالجة السلبيات","المبادرة في التواصل المستمر مع أولياء الأمور","الإعلان عن قنوات التواصل بين المدرسة وأولياء الأمور","المعلومات الدقيقة والشاملة لأداء المتعلمين للتطوير والتحسين","تثقيف أولياء الأمور بالاختبارات الدولية والبرامج الوزارية","تفعيل المجالس الدورية مع أولياء الأمور","احتواء أولياء الأمور"]],["مرن وقادر على تنفيذ أعماله في ظل ظروف العمل المختلفة",5,["مواجهة المواقف والمخاطر واتخاذ القرارات (ملف الأزمات)","تفعيل الصلاحيات وحصرها","إدارة المهام بفاعلية مع الحفاظ على جودتها","التواصل الفعال مع الجهات الرسمية لإنجاز المهام"]],["يدعم ويشارك في المبادرات النوعية",5,["الدعم والمشاركة في المبادرات النوعية وتقييمها وتطويرها","إعداد التقارير حول المبادرات المقدمة","متابعة تفعيل العمل التطوعي وإعداد التقارير الخاصة به","متابعة طلاب الصف الثالث ثانوي في إكمال ساعات التطوع"]],["يتخذ إجراءات تربوية تحقق الانضباط المدرسي",5,["خطة الانضباط المدرسي","تطبيق قواعد السلوك والمواظبة","تقييم وتطوير الإجراءات مع فرق العمل بالمدرسة","سجل التأخر الصباحي","سجل الاستئذان للطلاب","التواصل مع أولياء الأمور","تفعيل سجل غياب الطلاب اليومي وإكمال بنوده","رصد الغياب والتأخر في نظام نور"]],["يدير الموارد في المدرسة بكفاءة",5,["تفعيل اللجان والفرق","استثمار الموارد المادية والبشرية في المدرسة لتحقيق أفضل النتائج","توزيع المهام على منسوبي المدرسة بكفاءة وعدالة"]],["يعد خطة للتطوير المهني",5,["خطة التطوير المهني لمنسوبي المدرسة","تطوير الخطط من أجل تحسين الأداء وتحديد الأولى بالرعاية ودعمها","تصنيف منسوبي المدرسة","تفعيل أساليب التطوير المهني (ورش عمل، دورات، مجتمعات التعلم المهنية، تبادل الزيارات، دروس تطبيقية)","حصر الحاصلين على الرخصة المهنية ودعم الحصول عليها","نقل الخبرة بين منسوبي المدرسة"]],["يقدم التغذية الراجعة ويتابع تحقق مؤشرات الأداء الوظيفي",5,["شرح بنود الأداء الوظيفي لمنسوبي المدرسة","استخدام منهجية واضحة لقياس مدى تقدم مؤشرات الأداء","تقديم توصيات واضحة لتحسين أداء منسوبي المدرسة","تزويد منسوبي المدرسة بنسخة من الأداء لمتابعة التوصيات"]],["يدعم تنفيذ برامج التطوير المهني",5,["تقويم مجالات التطوير المهني وقياس أثرها وتطورها","تصنيف منسوبي المدرسة وتحديد فئة الأولى بالرعاية ودعمها","حصر الحاصلين على الرخصة المهنية ودعم الحصول عليها","حصر الاحتياجات التدريبية لمنسوبي المدرسة"]],["يقيم أداء منسوبي المدرسة",5,["تقويم أداء المرؤوسين بالاستناد على مصادر تقويم الأداء الوظيفي","تصنيف منسوبي المدرسة وفقاً لمستويات الأداء","وضع خطة لتطوير الأقل أداءً","اعتماد الأداء الوظيفي لمنسوبي المدرسة واطلاعهم عليه"]],["ينفذ إجراءات علمية لتحسين نتائج التعلم",5,["تشخيص أداء المتعلمين","تصنيف أداء المتعلمين وفقاً لنتائج التشخيص","تكريم الطالبات المتميزات وأولياء أمورهن","بناء خطة متكاملة لتعزيز المتميزين ومعالجة الأكثر ضعفاً","إعداد برامج تدريبية للقدرات والتحصيلي"]],["يسهم في تحسين مستوى أداء المدرسة",10,["تصنيف المدرسة في مستوى (أداء التميز أو المتقدم)","تقدم المدرسة في المعايير بنسبة 5% للانطلاق و10% للتهيئة","قياس رضا أولياء الأمور عن تعلم بناتهم","العمل على تحسين نواتج التعلم"]],["يعد الخطط المدرسية اللازمة",5,["إعداد خطة مكتملة وشاملة وفق منهجية علمية وتقييمها ووضع خطة بديلة لها","الخطة التشغيلية","خطة المدرسة الفصلية والأسبوعية","خطة الزيارات","الخطة الفصلية لمديرة المدرسة","خطة التحسين وفق النموذج الإشرافي"]],["يتابع تنفيذ الخطط المدرسية بمختلف أنواعها",5,["الخطة التشغيلية وفق الأهداف العامة لوكالة التعليم","إكمال بنود الخطة","التقيد بالمجالات المعتمدة من وزارة التعليم","تفعيل الخطة الفصلية والأسبوعية ومشاركتها مع ولي الأمر","تفعيل استمارة التنفيذ والمتابعة لبرامج الخطة","توثيق اطلاع منسوبي المدرسة على خطة الزيارات","إعداد الجدول الزمني لبرامج الخطة","متابعة خطة تصميم التدريس","توثيق منجزات الخطة وإعداد التقارير لها","قياس الأثر من تنفيذ البرامج"]],["يهيئ الفرص والإمكانات الداعمة لمشاركة الطلاب في الأنشطة الصفية وغير الصفية",5,["تهيئة الفرص والإمكانات لمشاركة الطلاب في الأنشطة الصفية وغير الصفية","تقييم تنفيذ الأنشطة الصفية وغير الصفية","تطوير الأنشطة ورفع تقارير للجهات المختصة","إشراك الطلاب في اختيار الأنشطة التي تناسب اهتماماتهم"]],["يوظف المنصات الرقمية وتطبيقاتها المعتمدة في دعم عمليات التعليم والتعلم",5,["اطلاع منسوبات المدرسة على شروط استخدام المنصات الرقمية وتطبيقاتها","استخدام المنصات الرقمية وتطبيقاتها لدعم عملية التعليم والتعلم","توظيف البدائل المتاحة","تقارير تفعيل منصة مدرستي","تقديم الدعم اللازم للمشكلات التقنية التي تواجه المعلمات والطالبات في منصة مدرستي"]],["يتابع تعزيز السلوك الإيجابي للطلاب",5,["متابعة تفعيل برامج تعزيز السلوك الإيجابي وإعداد تقاريرها","استخدام طرق إبداعية ومبتكرة في تفعيل تعزيز السلوك الإيجابي","متابعة الحالات الفردية عن طريق الموجه الطلابي وتقارير التحسن","تكريم الطلاب المتحسنين سلوكياً"]],["يهيئ بيئة مدرسية آمنة ومحفزة على التعليم",5,["سلامة لوحة المدرسة","رفع العلم على سارية المدرسة وسلامته","توفر صور ولاة الأمر والعلم في إدارة المدرسة","توفر الهيكل التنظيمي للمدرسة","تفعيل استمارة الجولات التفقدية للأمن والسلامة","النظافة العامة للمبنى المدرسي","توفر المخطط التفصيلي للمدرسة","توفر لوح للإعلانات وتفعيلها في التعزيز","المقصف المدرسي ومتابعة الاشتراطات","توفر مقر للإرشاد الصحي وتفعيل برامجه","تفعيل مصادر التعلم","تفعيل استمارة المتابعة","جرد العهد وتوثيق تسليمها واستلامها","توفر مخارج الطوارئ وتهيئة نقطة التجمع","لوحات إرشادية","طفايات الحريق وصلاحيتها","سلامة جهاز الإنذار بالمدرسة"]]];
+const PN=["التقويم النصف سنوي","التقويم النهائي"];
+const q=new URLSearchParams(location.search),ROLE=q.get("r")==="s"?"s":"p";
+const ls={g(k){try{return localStorage.getItem(k)}catch(e){return null}},s(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let code=(q.get("c")||"").trim()||ls.g("ptc_last")||"";
+const defPR=()=>({info:{},sc:[{},{}],ev:{},att:{}}),defSU=()=>({sc:[{},{}],fb:[{},{}],gen:["",""],dev:["",""]});
+let PR=defPR(),SU=defSU(),T={pr:0,su:0},tab=0,sv=null,db=null,ref=null,FS=null,dirty=false,timer=null,pendR=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SC=w=>w=="p"?PR.sc:SU.sc;
+const gs=(w,p,i)=>{const v=SC(w)[p][i];return v===undefined?(p==1?(SC(w)[0][i]||0):0):v};
+const wt=(w,p,i)=>gs(w,p,i)/5*E[i][1];
+const tot=(w,p)=>E.reduce((a,e,i)=>a+wt(w,p,i),0);
+const done=(w,p)=>E.filter((e,i)=>gs(w,p,i)).length;
+const grade=(x,d)=>d<19?"قيد الإدخال":x>=90?"ممتاز":x>=80?"جيد جداً":x>=70?"جيد":x>=60?"مقبول":"دون المستوى";
+const f=x=>x.toFixed(1);
+const unread=()=>ROLE=="p"&&T.su>Number(ls.g("ptc_seen_"+code)||0);
+function st(k,m){const e=$("st");if(!e)return;const M={saving:["جارٍ الحفظ…",""],ok:["محفوظ في السحابة ✓","ok"],local:["لا اتصال بالسحابة – محفوظ على جهازك فقط","err"],err:["لم يُحفظ في السحابة"+(m?" ("+m+")":""),"err"]};const x=M[k]||["",""];e.textContent=x[0];e.className="chip "+x[1]}
+function persist(){ls.s("ptc_"+code,JSON.stringify({PR,SU,T}))}
+function loadCache(){const r=ls.g("ptc_"+code);if(!r)return;try{const o=JSON.parse(r);PR=Object.assign(defPR(),o.PR);SU=Object.assign(defSU(),o.SU);T=Object.assign(T,o.T)}catch(e){}}
+function save(){persist();if(!code)return;dirty=true;st("saving");clearTimeout(timer);timer=setTimeout(push,600)}
+async function push(){if(!FS){st("local");return}try{const own=ROLE=="s"?"su":"pr",t=Date.now();T[own]=t;await FS.setDoc(ref,{[own]:JSON.stringify(ROLE=="s"?SU:PR),[own+"T"]:t},{merge:true});persist();dirty=false;st("ok")}catch(e){st("err",e.code||e.message)}}
+function onSnap(snap){
+if(!snap.exists()){if(ROLE=="p"&&Object.keys(PR.info).length&&!dirty)save();return}
+const d=snap.data(),own=ROLE=="s"?"su":"pr",oth=ROLE=="s"?"pr":"su";
+try{if(d[oth]){const o=JSON.parse(d[oth]);if(ROLE=="s")PR=Object.assign(defPR(),o);else SU=Object.assign(defSU(),o);T[oth]=d[oth+"T"]||0}}catch(e){}
+try{if(!dirty&&!snap.metadata.hasPendingWrites&&d[own]&&(d[own+"T"]||0)>(T[own]||0)){const o=JSON.parse(d[own]);if(ROLE=="s")SU=Object.assign(defSU(),o);else PR=Object.assign(defPR(),o);T[own]=d[own+"T"]}}catch(e){}
+persist();if(!snap.metadata.fromCache&&!dirty)st("ok");softRender()}
+function softRender(){const a=document.activeElement;if(a&&/INPUT|TEXTAREA/.test(a.tagName)){pendR=true;return}render()}
+document.addEventListener("focusout",()=>{if(pendR){pendR=false;setTimeout(softRender,400)}});
+async function init(){loadCache();render();
+try{const A=await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),B=await import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js");FS=B;db=B.getFirestore(A.initializeApp(CFG));ref=B.doc(db,"principal_evals",code);B.onSnapshot(ref,onSnap,e=>st("err",e.code))}catch(e){st("local")}}
+function newFile(){const A="abcdefghjkmnpqrstuvwxyz23456789",b=crypto.getRandomValues(new Uint8Array(16));code="p"+[...b].map(x=>A[x%A.length]).join("");go2()}
+function openCode(){const v=($("cin").value||"").trim();if(v){code=v;go2()}}
+function go2(){ls.s("ptc_last",code);try{const u=new URL(location.href);u.searchParams.set("c",code);history.replaceState(null,"",u)}catch(e){}init()}
+function link(r){const u=new URL(location.href);u.search="";u.searchParams.set("c",code);if(r)u.searchParams.set("r","s");return u.toString()}
+async function shareL(r){const u=link(r);try{if(navigator.share){await navigator.share({title:"منصة الأداء الوظيفي",url:u})}else{await navigator.clipboard.writeText(u);$("lm").textContent="تم نسخ الرابط ✓"}}catch(e){$("lm").textContent="انسخي الرابط من الخانة أعلاه"}}
+function nav(){const T2=["الرئيسية",PN[0],PN[1],"الملخص"];if(ROLE=="p")T2.push("التغذية الراجعة"+(unread()?" 🔔":""));$("nav").innerHTML=T2.map((t,i)=>`<button class="${i==tab?"on":""}" onclick="go(${i})">${t}</button>`).join("")}
+function go(i){tab=i;if(ROLE=="p"&&i>0)ls.s("ptc_seen_"+code,String(T.su));render();window.scrollTo(0,0)}
+function inp(k,l,t){return`<label>${l}</label><input type="${t||"text"}" value="${esc(PR.info[k])}" oninput="setInfo('${k}',this.value)">`}
+function setInfo(k,v){PR.info[k]=v;save()}
+function home(){const isS=ROLE=="s",I=PR.info;
+const info=isS?`<div class="ro">المدرسة: ${esc(I.school)||"—"}\nالمرحلة: ${esc(I.stage)||"—"}\nالمديرة: ${esc(I.mgr)||"—"}\nالرقم الوزاري: ${esc(I.mno)||"—"}</div>`:`${inp("school","اسم المدرسة")}${inp("stage","المرحلة")}${inp("mgr","اسم مديرة المدرسة")}${inp("mno","الرقم الوزاري")}${inp("mp","رقم الجوال","tel")}`;
+return`${unread()?`<div class="card" style="cursor:pointer" onclick="go(4)"><h2>🔔 وصلتك تغذية راجعة جديدة من المشرفة</h2><div class="cen">اضغطي لعرضها</div></div>`:""}
+<div class="card"><h2>${isS?"بيانات المدرسة":"البيانات الأساسية"}</h2>${info}</div>
+<div class="card"><h2>ملخص التقدم</h2><div class="grid">${[0,1].map(p=>`<div class="card cen" style="margin:0;cursor:pointer" onclick="go(${p+1})"><div>${PN[p]}</div><div class="big">${f(tot("p",p))}</div><div>ذاتي • ${done("p",p)}/19</div><div class="big" style="font-size:24px;color:var(--ok)">${f(tot("s",p))}</div><div>المشرفة • ${done("s",p)}/19</div></div>`).join("")}</div></div>
+${isS?"":`<div class="card"><h2>الملف والمشاركة</h2><div class="cen">رمز ملفك: <b style="color:var(--gold)">${esc(code)}</b></div><label>رابطك (احفظيه في المفضلة، وبه تفتحين ملفك من أي جهاز)</label><input type="text" readonly value="${esc(link(0))}" onfocus="this.select()"><label>رابط المشرفة</label><input type="text" readonly value="${esc(link(1))}" onfocus="this.select()"><div class="row" style="margin-top:8px"><button class="btn" onclick="shareL(0)">مشاركة رابطي</button><button class="btn" onclick="shareL(1)">مشاركة رابط المشرفة</button></div><div class="cen" id="lm"></div></div>`}`}
+function scoreRow(w,p,i,edit,label){return`<div class="sub">${label}${edit?"":" (عرض فقط)"}</div><div class="pts">${[1,2,3,4,5].map(k=>`<button class="${gs(w,p,i)==k?"on":""}" ${edit?`onclick="setS('${w}',${p},${i},${k})"`:"disabled"}>${k}</button>`).join("")}</div>`}
+function setS(w,p,i,k){const o=SC(w)[p];o[i]=gs(w,p,i)==k?0:k;save();sv=p+"-"+i;render()}
+function setE(i,j,k,v,q){const d=PR.ev[i]=PR.ev[i]||{};d[j]=d[j]||{};if(k=="st"&&d[j].st==v)v="";d[j][k]=v;save();if(!q){sv=cur+"-"+i;render()}}
+function addL(i){const el=$("lk"+i);let v=(el.value||"").trim();if(!v)return;if(!/^https?:\/\//i.test(v))v="https://"+v;(PR.att[i]=PR.att[i]||[]).push({n:"رابط "+((PR.att[i]||[]).length+1),u:v});save();sv=cur+"-"+i;render()}
+function rmA(i,k){PR.att[i].splice(k,1);save();sv=cur+"-"+i;render()}
+function setFb(p,i,v){SU.fb[p][i]=v;save()}
+function setGen(p,v){SU.gen[p]=v;save()}
+function setDev(p,v){SU.dev[p]=v;save()}
+let cur=0;
+function item(p,i){const e=E[i],ev=PR.ev[i]||{},at=PR.att[i]||[],isS=ROLE=="s",fb=(SU.fb[p]||{})[i]||"";
+const sp=gs("p",p,i),ss=gs("s",p,i),n=Object.values(ev).filter(x=>x.st=="y").length;
+return`<details class="el" ${sv===p+"-"+i?"open":""} ontoggle="if(this.open)sv='${p}-${i}'"><summary><span class="num">${i+1}</span><span class="t">${e[0]}<div class="w">الوزن ${e[1]}% • شواهد ${n}/${e[2].length}</div></span><span class="sc">${sp?f(wt("p",p,i)):"–"} | ${ss?f(wt("s",p,i)):"–"}</span></summary><div class="body">
+${scoreRow("p",p,i,!isS,"التقييم الذاتي")}${scoreRow("s",p,i,isS,"تقييم المشرفة")}
+<div class="cen" style="font-size:11px">5 = 90–100% • 4 = 80–89% • 3 = 70–79% • 2 = 60–69% • 1 = أقل من 60%</div>
+<div class="sub">الشواهد</div>
+${e[2].map((t,j)=>{const x=ev[j]||{};return`<div class="ev"><div class="h"><span>${j+1}- ${esc(t)}</span></div>${isS?`<div class="cen">${x.st=="y"?"✅ نفذ":x.st=="n"?"❌ لم ينفذ":"— لم يُحدد"}${x.n?" • "+esc(x.n):""}</div>`:`<div class="yn"><button class="${x.st=="y"?"on y":""}" onclick="setE(${i},${j},'st','y')">نفذ</button><button class="${x.st=="n"?"on n":""}" onclick="setE(${i},${j},'st','n')">لم ينفذ</button></div><input type="text" placeholder="ملاحظة على الشاهد" value="${esc(x.n)}" oninput="setE(${i},${j},'n',this.value,1)">`}</div>`}).join("")}
+<div class="att"><div class="gold">روابط الشواهد (درايف)</div>${isS?"":`<div class="row" style="margin:6px 0"><input type="text" id="lk${i}" placeholder="الصقي رابط الملف هنا" style="flex:3 1 160px"><button class="btn" style="flex:1 1 70px" onclick="addL(${i})">إضافة</button></div>`}${at.map((a,k)=>`<div class="f"><a href="${esc(a.u)}" target="_blank" rel="noopener">🔗 ${esc(a.n)}</a>${isS?"":`<button onclick="rmA(${i},${k})">حذف</button>`}</div>`).join("")||(isS?'<div class="cen">لا توجد روابط</div>':"")}</div>
+<div class="sub">التغذية الراجعة من المشرفة</div>
+${isS?`<textarea oninput="setFb(${p},${i},this.value)">${esc(fb)}</textarea>`:`<div class="ro">${esc(fb)||"لا توجد بعد"}</div>`}
+</div></details>`}
+function period(p){cur=p;const isS=ROLE=="s";
+const box=(w,l)=>`<div><div>${l}</div><div class="big">${f(tot(w,p))}</div><div>${grade(tot(w,p),done(w,p))} • ${done(w,p)}/19</div></div>`;
+return`<div class="card cen"><h2>${PN[p]}</h2><div class="grid">${box("p","ذاتي")}${box("s","المشرفة")}</div>${p==1?'<div style="color:var(--gold);margin-top:6px">رُحّلت الدرجات من النصف سنوي تلقائياً ويمكن تعديلها. الشواهد والروابط مشتركة.</div>':""}</div>
+${E.map((e,i)=>item(p,i)).join("")}
+<div class="card"><h2>مجالات التطوير</h2>${isS?`<textarea style="min-height:90px" oninput="setDev(${p},this.value)">${esc(SU.dev[p])}</textarea>`:`<div class="ro">${esc(SU.dev[p])||"لا توجد بعد"}</div>`}</div>
+<div class="card"><h2>التغذية الراجعة العامة</h2>${isS?`<textarea style="min-height:110px" oninput="setGen(${p},this.value)">${esc(SU.gen[p])}</textarea>`:`<div class="ro">${esc(SU.gen[p])||"لا توجد بعد"}</div>`}</div>`}
+function summ(){return`<div class="card"><h2>الملخص</h2><div class="wrap"><table><tr><th>م</th><th>العنصر</th><th>وزن</th><th>ذاتي نصف</th><th>مشرفة نصف</th><th>ذاتي نهائي</th><th>مشرفة نهائي</th></tr>${E.map((e,i)=>`<tr><td>${i+1}</td><td>${e[0]}</td><td>${e[1]}</td><td>${f(wt("p",0,i))}</td><td>${f(wt("s",0,i))}</td><td>${f(wt("p",1,i))}</td><td>${f(wt("s",1,i))}</td></tr>`).join("")}<tr><th colspan="3">المجموع من 100</th><th>${f(tot("p",0))}</th><th>${f(tot("s",0))}</th><th>${f(tot("p",1))}</th><th>${f(tot("s",1))}</th></tr><tr><th colspan="3">التقدير</th><th>${grade(tot("p",0),done("p",0))}</th><th>${grade(tot("s",0),done("s",0))}</th><th>${grade(tot("p",1),done("p",1))}</th><th>${grade(tot("s",1),done("s",1))}</th></tr></table></div><p class="cen">النسبة الموزونة = (الدرجة ÷ 5) × وزن البند.</p><button class="btn noprint" onclick="window.print()">طباعة / PDF</button></div>`}
+function fbTab(){return[0,1].map(p=>{const L=E.map((e,i)=>({i,t:(SU.fb[p]||{})[i]})).filter(x=>x.t);return`<div class="card"><h2>${PN[p]}</h2>${SU.gen[p]?`<div class="sub">عامة</div><div class="ro">${esc(SU.gen[p])}</div>`:""}${SU.dev[p]?`<div class="sub">مجالات التطوير</div><div class="ro">${esc(SU.dev[p])}</div>`:""}${L.map(x=>`<div class="sub">${x.i+1}) ${E[x.i][0]}</div><div class="ro">${esc(x.t)}</div>`).join("")}${!L.length&&!SU.gen[p]&&!SU.dev[p]?'<div class="cen">لا توجد ملاحظات بعد</div>':""}</div>`}).join("")}
+function start(){$("nav").innerHTML="";$("m").innerHTML=`<div class="card"><h2>${ROLE=="s"?"فتح ملف المديرة":"البدء"}</h2>${ROLE=="s"?"":`<button class="btn" onclick="newFile()">إنشاء ملف جديد</button><div class="cen" style="margin:10px 0">أو</div>`}<label>لدي رمز ملف</label><input type="text" id="cin" placeholder="الصقي الرمز هنا"><button class="btn" style="margin-top:8px" onclick="openCode()">فتح</button><p class="cen">${ROLE=="s"?"افتحي الرابط الذي أرسلته المديرة مباشرة.":"بعد الإنشاء احفظي الرابط في المفضلة، وبه تفتحين ملفك من أي جهاز."}</p></div>`}
+function render(){if(!code){start();return}nav();$("m").innerHTML=tab==0?home():tab==3?summ():tab==4&&ROLE=="p"?fbTab():period(tab-1)}
+if(ROLE=="s")document.getElementById("rl").textContent="وضع المشرفة";
+code?init():start();
+
+</script>
+</body>
+</html>
